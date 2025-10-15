@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Dashboard</title>
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+</head>
+<body>
+  <!-- HEADER mit Login/Register -->
+  <header>
+    <h1 id="community-name" class="hidden">Community: Fulda</h1>
+
+    <div id="auth-container">
+      <div id="login-form">
+        <input type="text" id="username" placeholder="Benutzername" />
+        <input type="password" id="password" placeholder="Passwort" />
+        <button id="login-btn">Login</button>
+        <button id="register-btn">Registrieren</button>
+      </div>
+      <div id="welcome-msg" class="hidden">
+        DeineEnergiewende <span id="user-name"></span>!
+        <button id="logout-btn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="layout">
+    <!-- Linke Spalte -->
+    <aside id="left-panel">
+      <section class="card collapsible">
+        <h2>DeineEnergiewende - Strategie</h2>
+        <p id="strategy-text">Unsere Community verfolgt das Ziel, ein CO₂-neutrales Wärmenetz aufzubauen...</p>
+        <a href="#" class="more-link">mehr lesen</a>
+      </section>
+
+      <section class="card collapsible">
+        <h2>Aktuelle Projekt-Informationen</h2>
+        <p id="project-info">In diesem Monat starten die Arbeiten an der neuen Übergabestation...</p>
+        <a href="#" class="more-link">mehr lesen</a>
+      </section>
+
+      <section class="card chat-section">
+        <h2>Community-Chat</h2>
+        <div id="chat-box"></div>
+        <div class="chat-input">
+          <input type="text" id="chat-input-text" placeholder="Nachricht eingeben..." />
+          <button id="chat-send">Senden</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Aktuelle Community-Events</h2>
+        <ul id="events-list"></ul>
+      </section>
+    </aside>
+
+    <!-- Mittlere Spalte: Karte -->
+    <main id="map-container">
+      <div id="map"></div>
+    </main>
+
+    <!-- Rechte Spalte -->
+    <aside id="right-panel">
+      <section class="card">
+        <h2>Community-Daten</h2>
+        <table id="community-data"></table>
+      </section>
+
+      <section class="card">
+        <h2>Community-Anlagen</h2>
+        <button id="btn-detailplanung">Detail-Planung</button>
+      </section>
+
+      <section class="card">
+        <h2>Mein Haus</h2>
+        <table id="house-data"></table>
+      </section>
+
+      <section class="card">
+        <h2>Meine Projektplanung</h2>
+        <button id="open-planner">Zum Berechnungstool →</button>
+      </section>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <!-- <script src="/socket.io/socket.io.js"></script> -->
+  <script src="client.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{
+  "fulda": {
+    "name": "Fulda",
+    "strategy": "Unsere Community setzt auf eine CO₂-neutrale Wärmeversorgung durch Wärmepumpen und Nahwärmenetze.",
+    "projects": "Zurzeit läuft die Planung für ein zentrales Wärmenetz in der Innenstadt.",
+    "chat": [
+      { "user": "Anna", "message": "Wann ist das nächste Treffen?" },
+      { "user": "Tom", "message": "Am Donnerstag um 18 Uhr im Rathaus!" }
+    ],
+    "events": [
+      "Infoabend am 18.10.",
+      "Baustellenbesichtigung am 24.10."
+    ],
+    "data": {
+      "rohrlaenge": "4.2 km",
+      "heizbedarf": "2.1 GWh/a",
+      "liniendichte": "0.5 MWh/m",
+      "anschlussquote": "72%",
+      "anschlussnehmer": 48
+    },
+    "coordinates": [
+      [50.554, 9.67],
+      [50.558, 9.69],
+      [50.561, 9.68],
+      [50.559, 9.66],
+      [50.554, 9.67]
+    ],
+    "color": "#0077ff"
+  },
+  "osterbach": {
+    "name": "osterbach",
+"strategy": "Deine Energiewende ist eine Plattform zur Unterstützung der Entscheidungen für Deine persönliche Energiewende.\nIn vielen Fällen ist eine Quartiers-Lösung wirtschaftlich günstiger als eine Einzellösung.\nUm das herauszufinden, kannst Du auf dieser Web-Plattform Wirtschaftlichkeitsberechnungen für Einzellösungen und Community-Varianten durchführen.\nWenn gewünscht, kannst Du Dich auf dieser Plattform auch mit Nachbarn vernetzen, um über gemeinsame Lösungen nachzudenken und diese zu bewerten.\nÜber die Plattform kann eine gemeinsame Organisation strukturiert werden, mit einem oder mehreren Ansprechpartnern, die hier \"Community Manager\" genannt werden.\nFalls es zu einem gemeinsamen Projekt kommt, wird auf dieser Community-Seite der Fortschritt des Projektes dargestellt.\nDie Informationen auf dieser Seite sind exklusiv nur für die Mitglieder der Community einsehbar.\nJedes Community-Mitglied kann bestimmen, welche Daten der eigenen Planung an die anderen Mitglieder der Community kommuniziert werden sollen.\nBeispielsweise kann man einen persönlichen \"Readiness\"-Level angeben. Zusammen mit den Angaben der anderen Mitglieder kann rollierend beurteilt werden, wie hoch die Entscheidungsreife aktuell ist.",
+    "projects": "Zurzeit läuft die Planung für das Wärmenetz in unserem Quartier.",
+    "chat": [
+      { "user": "Birgit", "message": "Wann sind die Ortsbesichtigungen für die Hausanschlüsse?" },
+      { "user": "Gerd", "message": "Am kommenden Mittwoch und Donnerstag sind sie in unserer Straße!" }
+    ],
+    "events": [
+      "Besichtigung der Referenzanlage der EAM in Dittershausen am 24.11.2025",
+      "Weihnachtsmarkt mit Infostand an der Johannis-Kirche am 6.12."
+    ],
+    "data": {
+      "rohrlaenge": "4.2 km",
+      "heizbedarf": "2.1 GWh/a",
+      "liniendichte": "0.5 MWh/m",
+      "anschlussquote": "72%",
+      "anschlussnehmer": 48
+    },
+    "coordinates": [
+      [51.33484540693757, 9.547104631573323],
+      [51.33193679053118, 9.549322345956929],
+      [51.33084887477593, 9.545198496896505],
+      [51.32996707148673, 9.541331242888731],
+      [51.329428819585935, 9.538930246324664],
+      [51.32899363257879, 9.537354019572682],
+      [51.329371558373595, 9.537354019572682],
+      [51.32976093320742, 9.537225722046358],
+      [51.332371949605616, 9.541111304272178],
+      [51.33255517324347, 9.54173446368575],
+      [51.33284145871178, 9.542614218151973],
+      [51.33350563411391, 9.543878865197172],
+      [51.33394077829839, 9.544648650355116],
+      [51.334272859239526, 9.545345122640876],
+      [51.33484540693757, 9.547104631573323]
+    ],
+    "color": "#00cc66"
+  },
+  "immenhausen": {
+    "name": "immenhausen",
+"strategy": "Deine Energiewende ist eine Plattform zur Unterstützung der Entscheidungen für Deine persönliche Energiewende.\nIn vielen Fällen ist eine Quartiers-Lösung wirtschaftlich günstiger als eine Einzellösung.\nUm das herauszufinden, kannst Du auf dieser Web-Plattform Wirtschaftlichkeitsberechnungen für Einzellösungen und Community-Varianten durchführen.\nWenn gewünscht, kannst Du Dich auf dieser Plattform auch mit Nachbarn vernetzen, um über gemeinsame Lösungen nachzudenken und diese zu bewerten.\nÜber die Plattform kann eine gemeinsame Organisation strukturiert werden, mit einem oder mehreren Ansprechpartnern, die hier \"Community Manager\" genannt werden.\nFalls es zu einem gemeinsamen Projekt kommt, wird auf dieser Community-Seite der Fortschritt des Projektes dargestellt.\nDie Informationen auf dieser Seite sind exklusiv nur für die Mitglieder der Community einsehbar.\nJedes Community-Mitglied kann bestimmen, welche Daten der eigenen Planung an die anderen Mitglieder der Community kommuniziert werden sollen.\nBeispielsweise kann man einen persönlichen \"Readiness\"-Level angeben. Zusammen mit den Angaben der anderen Mitglieder kann rollierend beurteilt werden, wie hoch die Entscheidungsreife aktuell ist.",
+    "projects": "Zurzeit läuft die Planung für das Wärmenetz in unserem Quartier.",
+    "chat": [
+      { "user": "Birgit", "message": "Wann sind die Ortsbesichtigungen für die Hausanschlüsse?" },
+      { "user": "Gerd", "message": "Am kommenden Mittwoch und Donnerstag sind sie in unserer Straße!" }
+    ],
+    "events": [
+      "Besichtigung der Referenzanlage der EAM in Dittershausen am 24.11.2025",
+      "Weihnachtsmarkt mit Infostand an der Johannis-Kirche am 6.12."
+    ],
+    "data": {
+      "rohrlaenge": "70 km",
+      "heizbedarf": "36 GWh/a",
+      "liniendichte": "514 kWh/m",
+      "anschlussquote": "72%",
+      "anschlussnehmer": 1720
+    },
+    "coordinates": [
+        [51.441489145312175, 9.46306058772183],
+        [51.441809022521305, 9.483881443422469],
+        [51.43984402713248, 9.498837269348279],
+        [51.43358289664896, 9.50433573476218],
+        [51.433765715541305, 9.508514568476741],
+        [51.43184608068218, 9.511447083364155],
+        [51.4276865951045, 9.508734507093298],
+        [51.42599526741029, 9.50257622582973],
+        [51.423846733854425, 9.49803082775424],
+        [51.418772136578866, 9.493558742550931],
+        [51.41749196899448, 9.482415185978763],
+        [51.41758341072524, 9.469512120474143],
+        [51.417720572978396, 9.461960894639052],
+        [51.41749196899448, 9.450450773705954],
+        [51.42055516739487, 9.441946480532453],
+        [51.42942356919543, 9.44187316766027],
+        [51.43810744921086, 9.444292492442386],
+        [51.44016391586391, 9.448104761796023],
+        [51.441489145312175, 9.46306058772183]
+    ],
+    "color": "#00cc66"
+  }
+
+}
